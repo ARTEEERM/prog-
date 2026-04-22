@@ -1,18 +1,3 @@
-# prog-
-mkdir random-task-generator
-cd random-task-generator
-touch main.py tasks.json .gitignore README.md requirements.txt
-tkinter
-pip install -r requirements.txt
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.vscode/
-.idea/
-*.log
-*.tmp
-tasks.json
 import tkinter as tk
 from tkinter import ttk, messagebox, simpledialog
 import json
